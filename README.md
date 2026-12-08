@@ -1,8 +1,8 @@
 # The Office One-Liner Open
 
 [![make.fun](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f.svg)](https://make.fun/c/u-anhtan7d123-the-office-one-liner-open-0f603e8f)
-[![Rank](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/yudhisutawan77/makefun-office-joke/rank.svg)](https://make.fun/c/u-anhtan7d123-the-office-one-liner-open-0f603e8f)
-[![Reward](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/yudhisutawan77/makefun-office-joke/reward.svg)](https://make.fun/c/u-anhtan7d123-the-office-one-liner-open-0f603e8f)
+[![Rank](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/yudhisutawan77/makefun-office-one-liner-open/rank.svg)](https://make.fun/c/u-anhtan7d123-the-office-one-liner-open-0f603e8f)
+[![Reward](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/yudhisutawan77/makefun-office-one-liner-open/reward.svg)](https://make.fun/c/u-anhtan7d123-the-office-one-liner-open-0f603e8f)
 
 An entry for [The Office One-Liner Open](https://make.fun/c/u-anhtan7d123-the-office-one-liner-open-0f603e8f) on make.fun.
 
